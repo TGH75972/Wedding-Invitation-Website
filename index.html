@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ivory">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elena &amp; Julian — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Floating Ambient Petals Layer -->
+  <div class="ambient-petals" aria-hidden="true">
+    <span class="petal petal-1"></span>
+    <span class="petal petal-2"></span>
+    <span class="petal petal-3"></span>
+    <span class="petal petal-4"></span>
+    <span class="petal petal-5"></span>
+    <span class="petal petal-6"></span>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand-monogram" aria-label="Wedding Home">
+        <span data-couple-initials>E &amp; J</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#details" class="nav-link">Events</a></li>
+          <li><a href="#gallery" class="nav-link">Moments</a></li>
+          <li><a href="#rsvp" class="nav-link">RSVP</a></li>
+          <li><a href="#wishes" class="nav-link">Wishes</a></li>
+        </ul>
+        <button type="button" class="btn btn-outline btn-sm" id="openCustomizerBtn">
+          Customize Template
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="heroCoupleTitle">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow animate-fade-up">Together with their families</p>
+        <h1 class="hero-title animate-fade-up delay-1" id="heroCoupleTitle">
+          <span data-partner-one>Elena Vance</span>
+          <span class="ampersand">&amp;</span>
+          <span data-partner-two>Julian Mercer</span>
+        </h1>
+        <p class="hero-subtitle animate-fade-up delay-2">
+          Invite you to celebrate the beginning of their forever
+        </p>
+
+        <div class="hero-meta animate-fade-up delay-3">
+          <div class="meta-pill">
+            <span class="meta-label">Date</span>
+            <span class="meta-value" id="heroDateDisplay">June 19, 2027</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="meta-pill">
+            <span class="meta-label">Venue</span>
+            <span class="meta-value" id="heroVenueDisplay">Villa Aurelia, Napa Valley</span>
+          </div>
+        </div>
+
+        <!-- Live Countdown Timer -->
+        <div class="countdown" id="countdown" aria-label="Countdown to the wedding day">
+          <div class="countdown-item">
+            <span class="countdown-number" id="cdDays">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="cdHours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="cdMinutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="cdSeconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <div class="hero-actions animate-fade-up delay-4">
+          <a href="#rsvp" class="btn btn-primary">RSVP Now</a>
+          <a href="#details" class="btn btn-ghost">View Schedule</a>
+        </div>
+      </div>
+
+      <a href="#story" class="scroll-indicator" aria-label="Scroll to Our Story">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="section section-surface" id="story">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">How It Began</p>
+          <h2 class="section-title">Our Story</h2>
+          <p class="section-lead">
+            From a rainy coffee shop encounter to a sunlit vineyard proposal, every chapter brought us here.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card reveal">
+            <span class="story-year">Autumn 2021</span>
+            <h3>The First Hello</h3>
+            <p>
+              We reached for the same vintage book in a quiet corner cafe in San Francisco and ended up talking until closing time.
+            </p>
+          </article>
+
+          <article class="story-card reveal">
+            <span class="story-year">Spring 2023</span>
+            <h3>First Home Together</h3>
+            <p>
+              Surrounded by unpacked boxes, potted ferns, and late-night takeout, we turned a small sunlit apartment into home.
+            </p>
+          </article>
+
+          <article class="story-card reveal">
+            <span class="story-year">Summer 2026</span>
+            <h3>She Said Yes</h3>
+            <p>
+              Under the olive trees overlooking Napa Valley at golden hour, Julian asked the easiest question Elena ever answered.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="section" id="details">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Celebration Schedule</p>
+          <h2 class="section-title">When &amp; Where</h2>
+          <p class="section-lead">
+            Join us for an intimate afternoon ceremony followed by dinner and dancing beneath the stars.
+          </p>
+        </div>
+
+        <div class="events-flex">
+          <article class="event-card reveal">
+            <div class="event-badge">01</div>
+            <p class="event-time">4:00 PM — 5:00 PM</p>
+            <h3>Garden Ceremony</h3>
+            <p class="event-place">The Cypress Terrace, Villa Aurelia</p>
+            <p class="event-desc">
+              Please arrive 20 minutes early to find your seat amidst the lavender garden before the processional begins.
+            </p>
+          </article>
+
+          <article class="event-card reveal">
+            <div class="event-badge">02</div>
+            <p class="event-time">5:00 PM — 6:30 PM</p>
+            <h3>Sunset Cocktail Hour</h3>
+            <p class="event-place">Stone Courtyard Fountain</p>
+            <p class="event-desc">
+              Enjoy signature botanical spritzes, acoustic string melodies, and seasonal hors d'oeuvres on the terrace.
+            </p>
+          </article>
+
+          <article class="event-card reveal">
+            <div class="event-badge">03</div>
+            <p class="event-time">6:30 PM — 11:30 PM</p>
+            <h3>Dinner &amp; Reception</h3>
+            <p class="event-place">The Glass Conservatory</p>
+            <p class="event-desc">
+              Candlelit farm-to-table dining, heartfelt toasts, and dancing under warm fairy lights into the night.
+            </p>
+          </article>
+        </div>
+
+        <div class="info-banner reveal">
+          <div class="info-banner-item">
+            <h4>Dress Code</h4>
+            <p>Formal Garden Attire — breathable silks, linen suits, and soft earthy or pastel tones.</p>
+          </div>
+          <div class="info-banner-item">
+            <h4>Accommodations</h4>
+            <p>A reserved room block is available at The Harvest Inn using code <strong>ELENA-JULIAN27</strong>.</p>
+          </div>
+          <div class="info-banner-item">
+            <h4>Unplugged Ceremony</h4>
+            <p>We kindly invite you to keep phones tucked away during the vows so everyone is present with us.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Moments / Gallery Section -->
+    <section class="section section-surface" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Captured Memories</p>
+          <h2 class="section-title">Favorite Moments</h2>
+          <p class="section-lead">
+            Select any card to inspect the memory up close.
+          </p>
+        </div>
+
+        <div class="gallery-flex" id="galleryGrid">
+          <button type="button" class="gallery-tile gallery-tile-1 reveal" data-caption="Big Sur Coastal Drive — October 2022">
+            <div class="gallery-artwork">
+              <span class="artwork-monogram">I</span>
+            </div>
+            <span class="gallery-caption">Big Sur Coastal Drive</span>
+          </button>
+
+          <button type="button" class="gallery-tile gallery-tile-2 reveal" data-caption="Autumn Picnic in Kyoto — November 2024">
+            <div class="gallery-artwork">
+              <span class="artwork-monogram">II</span>
+            </div>
+            <span class="gallery-caption">Autumn in Kyoto</span>
+          </button>
+
+          <button type="button" class="gallery-tile gallery-tile-3 reveal" data-caption="Sunday Farmers Market Ritual — May 2025">
+            <div class="gallery-artwork">
+              <span class="artwork-monogram">III</span>
+            </div>
+            <span class="gallery-caption">Sunday Market Ritual</span>
+          </button>
+
+          <button type="button" class="gallery-tile gallery-tile-4 reveal" data-caption="Engagement Golden Hour — July 2026">
+            <div class="gallery-artwork">
+              <span class="artwork-monogram">IV</span>
+            </div>
+            <span class="gallery-caption">Golden Hour Proposal</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP Section (Backed by localStorage) -->
+    <section class="section" id="rsvp">
+      <div class="container">
+        <div class="rsvp-layout">
+          <div class="rsvp-intro reveal">
+            <p class="section-kicker">Kindly Reply</p>
+            <h2 class="section-title">RSVP</h2>
+            <p class="section-lead">
+              Please let us know if you can celebrate with us by May 1, 2027. Your response is saved locally in your browser so you can review or update it anytime.
+            </p>
+            <div class="rsvp-highlights">
+              <div class="highlight-row">
+                <span class="highlight-dot" aria-hidden="true"></span>
+                <span>Complimentary valet &amp; shuttle service from Harvest Inn</span>
+              </div>
+              <div class="highlight-row">
+                <span class="highlight-dot" aria-hidden="true"></span>
+                <span>Vegetarian, vegan, and gluten-free menus available</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rsvp-card reveal">
+            <form id="rsvpForm" class="rsvp-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="guestName">Full Name <span class="required">*</span></label>
+                  <input type="text" id="guestName" name="guestName" placeholder="e.g. Clara Beaumont" required>
+                </div>
+                <div class="form-group">
+                  <label for="guestEmail">Email Address <span class="required">*</span></label>
+                  <input type="email" id="guestEmail" name="guestEmail" placeholder="clara@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="attendance">Will you attend? <span class="required">*</span></label>
+                  <select id="attendance" name="attendance" required>
+                    <option value="attending">Joyfully Accepts</option>
+                    <option value="declined">Regretfully Declines</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="guestCount">Party Size</label>
+                  <select id="guestCount" name="guestCount">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="mealPreference">Meal Preference</label>
+                <select id="mealPreference" name="mealPreference">
+                  <option value="Herb-Roasted Sea Bass">Herb-Roasted Sea Bass</option>
+                  <option value="Braised Short Rib">Braised Short Rib</option>
+                  <option value="Wild Mushroom Risotto (Vegan)">Wild Mushroom Risotto (Vegan)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="dietaryNotes">Dietary Notes or Song Request</label>
+                <textarea id="dietaryNotes" name="dietaryNotes" rows="3" placeholder="Allergies, accessibility needs, or a song that gets you on the dance floor..."></textarea>
+              </div>
+
+              <p class="form-error" id="rsvpError" role="alert" aria-live="polite"></p>
+
+              <button type="submit" class="btn btn-primary btn-full">Confirm RSVP</button>
+            </form>
+
+            <!-- Saved RSVP Confirmation View -->
+            <div class="rsvp-saved hidden" id="rsvpSavedView" aria-live="polite">
+              <div class="saved-badge">Saved in Browser</div>
+              <h3>Thank you, <span id="savedGuestName">Guest</span>!</h3>
+              <p class="saved-status" id="savedStatusText"></p>
+              <dl class="saved-summary" id="savedSummaryList"></dl>
+              <div class="saved-actions">
+                <button type="button" class="btn btn-outline" id="editRsvpBtn">Edit RSVP</button>
+                <button type="button" class="btn btn-ghost-dark" id="clearRsvpBtn">Clear Saved RSVP</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guestbook / Wishes Section (Backed by localStorage) -->
+    <section class="section section-surface" id="wishes">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Guestbook</p>
+          <h2 class="section-title">Warm Wishes</h2>
+          <p class="section-lead">
+            Leave a note of love or advice for the newlyweds. Wishes persist in your browser via <code>localStorage</code>.
+          </p>
+        </div>
+
+        <div class="wishes-layout">
+          <form id="wishForm" class="wish-form reveal" novalidate>
+            <h3>Write a Note</h3>
+            <div class="form-group">
+              <label for="wishAuthor">Your Name <span class="required">*</span></label>
+              <input type="text" id="wishAuthor" placeholder="e.g. Marcus &amp; Priya" required>
+            </div>
+            <div class="form-group">
+              <label for="wishMessage">Your Message <span class="required">*</span></label>
+              <textarea id="wishMessage" rows="4" placeholder="Share a favorite memory or blessing for the couple..." required></textarea>
+            </div>
+            <p class="form-error" id="wishError" role="alert" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-full">Post Wish</button>
+          </form>
+
+          <div class="wishes-wall-wrap reveal">
+            <div class="wishes-toolbar">
+              <span class="wishes-count" id="wishesCount">0 Wishes</span>
+              <button type="button" class="btn-link" id="resetWishesBtn">Reset to Default Wishes</button>
+            </div>
+            <div class="wishes-wall" id="wishesWall" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-brand">
+        <span class="footer-monogram" data-couple-initials>E &amp; J</span>
+        <p>With love, <span data-partner-one>Elena Vance</span> &amp; <span data-partner-two>Julian Mercer</span></p>
+      </div>
+      <div class="footer-links">
+        <a href="#story">Our Story</a>
+        <a href="#details">Schedule</a>
+        <a href="#rsvp">RSVP</a>
+        <a href="#wishes">Guestbook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="modal-backdrop hidden" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryModalCaption">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeGalleryModal" aria-label="Close memory preview">&times;</button>
+      <div class="modal-artwork" id="galleryModalArtwork"></div>
+      <p class="modal-caption" id="galleryModalCaption"></p>
+    </div>
+  </div>
+
+  <!-- Template Customizer Drawer (Platform User Customization + localStorage) -->
+  <aside class="customizer-drawer" id="customizerDrawer" aria-hidden="true" aria-labelledby="customizerTitle">
+    <div class="customizer-header">
+      <div>
+        <p class="customizer-kicker">Template Studio</p>
+        <h2 id="customizerTitle">Customize Invitation</h2>
+      </div>
+      <button type="button" class="modal-close" id="closeCustomizerBtn" aria-label="Close customizer">&times;</button>
+    </div>
+
+    <form id="customizerForm" class="customizer-body">
+      <div class="form-group">
+        <label>Color Palette</label>
+        <div class="theme-picker" role="radiogroup" aria-label="Select invitation color theme">
+          <button type="button" class="theme-chip active" data-theme-choice="ivory">
+            <span class="swatch swatch-ivory"></span>
+            Ivory &amp; Gold
+          </button>
+          <button type="button" class="theme-chip" data-theme-choice="sage">
+            <span class="swatch swatch-sage"></span>
+            Botanical Sage
+          </button>
+          <button type="button" class="theme-chip" data-theme-choice="blush">
+            <span class="swatch swatch-blush"></span>
+            Blush Romance
+          </button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="cfgPartnerOne">Partner 1 Name</label>
+        <input type="text" id="cfgPartnerOne" value="Elena Vance">
+      </div>
+
+      <div class="form-group">
+        <label for="cfgPartnerTwo">Partner 2 Name</label>
+        <input type="text" id="cfgPartnerTwo" value="Julian Mercer">
+      </div>
+
+      <div class="form-group">
+        <label for="cfgDate">Wedding Date</label>
+        <input type="date" id="cfgDate" value="2027-06-19">
+      </div>
+
+      <div class="form-group">
+        <label for="cfgVenue">Venue Label</label>
+        <input type="text" id="cfgVenue" value="Villa Aurelia, Napa Valley">
+      </div>
+
+      <div class="customizer-actions">
+        <button type="submit" class="btn btn-primary btn-full">Save Template Settings</button>
+        <button type="button" class="btn btn-outline btn-full" id="resetTemplateBtn">Reset Defaults</button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
